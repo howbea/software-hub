@@ -1,0 +1,10 @@
+{
+  "name": "Software Hub",
+  "description": "Software center in quick settings",
+  "uuid": "softwarehub@github.com.howbea",
+  "shell-version": [
+    "48",
+    "49",
+    "50"
+  ]
+}
